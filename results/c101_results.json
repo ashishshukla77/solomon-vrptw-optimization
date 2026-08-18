@@ -1,0 +1,20 @@
+[
+  {
+    "instance": "C101",
+    "customers": 100,
+    "method": "regret_insertion",
+    "vehicles": 10,
+    "distance": 828.9369,
+    "total_demand": 1810.0,
+    "runtime_sec": 0.783138
+  },
+  {
+    "instance": "C101",
+    "customers": 100,
+    "method": "regret_plus_2opt",
+    "vehicles": 10,
+    "distance": 828.9369,
+    "total_demand": 1810.0,
+    "runtime_sec": 0.828009
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "instances": 56,
+  "customers_per_instance": 100,
+  "methods_compared": 2,
+  "instances_improved_by_2opt": 36,
+  "instances_with_no_distance_change": 20,
+  "average_distance_reduction_pct": 1.4026,
+  "median_distance_reduction_pct": 0.2333,
+  "maximum_distance_reduction_pct": 6.7105,
+  "vehicle_count_changed_in_2opt": 0,
+  "total_distance_before": 93229.2415,
+  "total_distance_after": 92016.7461,
+  "weighted_distance_reduction_pct": 1.3006,
+  "runtime_mean_insertion_sec": 0.032596,
+  "runtime_mean_2opt_sec": 0.061265,
+  "vehicle_match_to_sintef_best_known": 8,
+  "vehicle_match_pct": 14.29
+}

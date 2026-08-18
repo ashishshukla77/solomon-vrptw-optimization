@@ -1,0 +1,2 @@
+status: Optimization terminated successfully. (HiGHS Status 7: Optimal)
+objective: 85.2465
